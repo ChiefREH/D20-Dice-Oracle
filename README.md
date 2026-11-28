@@ -39,6 +39,7 @@ D20 Oracle is an Android application that uses a virtual 20-sided die to generat
 - **Language:** Kotlin
 - **UI Framework:** Jetpack Compose
 - **Development Environment:** Android Studio
+- **Testing:** Pixel 7a
 
 ## Project Structure
 
