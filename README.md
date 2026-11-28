@@ -11,7 +11,6 @@ D20 Oracle is an Android application that uses a virtual 20-sided die to generat
 
 ## Features
 
-- Virtual 20-sided die (D20) roll
 - Random results from 1 to 20
 - Eight possible outcome categories
 - Critical Fail and Critical Hit results
