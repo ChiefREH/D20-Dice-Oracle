@@ -70,7 +70,11 @@ Built with AI tools.
 
 ## License
 
-No license has been specified yet.
+D20 Oracle is released under the MIT License.
+
+Copyright (c) 2026 ChiefREH
+
+See the [LICENSE](LICENSE) file for details.
 
 ---
 
