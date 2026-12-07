@@ -6,10 +6,12 @@ D20 Oracle is an Android application that uses a virtual 20-sided die to generat
 
 ## Version
 
-**Current Version:** 0.1  
-**Status:** Initial Release
+Current Version: 0.2
+Status: Feature Update
 
-![D20 Oracle Interface](screenshots/d20-oracle-main.png)
+![D20 Oracle Main](screenshots/d20-oracle-main.png)
+
+![D20 Oracle Settings](screenshots/d20-oracle-settings.png)
 
 ## Features
 
@@ -17,8 +19,19 @@ D20 Oracle is an Android application that uses a virtual 20-sided die to generat
 - Eight possible outcome categories
 - Critical Fail and Critical Hit results
 - Last five rolls displayed in the results history
-- Dark-themed user interface
+- Six selectable visual themes
+- Persistent theme selection
+- Settings screen for theme customization
 - Credits screen with developer links
+
+## Available Themes
+
+- Midnight Dark
+- Light
+- Art Deco
+- Navy & Gold
+- Independence
+- Halloween / Black Cat
 
 ## Oracle Results
 
