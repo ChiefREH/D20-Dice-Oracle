@@ -9,11 +9,15 @@ D20 Oracle is an Android application that uses a virtual 20-sided die to generat
 - Current Version: 0.2
 - Status: Feature Update
 
+<div style="text-align: center;">
 <img src="screenshots/d20-oracle-main.png" alt="D20 Oracle Main" width="600">
+</div>
 
 - New color presets in Settings
 
+<div style="text-align: center;">
 <img src="screenshots/d20-oracle-settings.png" alt="D20 Oracle Settings" width="600">
+</div>
 
 ## Features
 
